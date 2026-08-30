@@ -1,0 +1,22 @@
+{
+  "userdata": [
+    {
+      "name": "name",
+      "age": "21",
+      "contact": "91",
+      "city": "delhi",
+      "id": "KvEy7Sd7Wes"
+    },
+    {
+      "name": "2",
+      "age": "2",
+      "contact": "2",
+      "city": "2",
+      "id": "zv1ImSAtvYE"
+    },
+    {
+      "id": "WMXIJH-XqFI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

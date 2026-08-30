@@ -1,0 +1,32 @@
+import { Route, Routes } from "react-router-dom";
+import Navbar from "./component/navbar";
+import Footer from "./component/footer";
+import Login from "./pages/login";
+import Home from "./pages/home";
+import Booking from "./pages/booking";
+import Details from "./pages/details";
+import Invoice from "./pages/invoice";
+import SignUp from "./pages/signup";
+import Form from "./database/form";
+
+
+
+
+export default function App(){
+  return(
+  <>
+  <Navbar />
+  <Routes>
+    <Route index element={<Home />} />
+    <Route path="/booking" element={<Booking />} />
+    <Route path="/details" element={<Details />} />
+    <Route path="/invoice" element={<Invoice />} />
+    <Route path="/login" element={<Login />} />
+    <Route path="/form" element={<Form />} />
+
+    
+
+  </Routes>
+  </>
+  )
+}
