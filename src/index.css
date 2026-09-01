@@ -1,164 +1,43 @@
-/* =========================================================
-   TAILWIND
-   ========================================================= */
-
 @import "tailwindcss";
 
-
-/* =========================================================
-   THEME
-   ========================================================= */
-
 @theme {
-  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", sans-serif;
+    --color-olive-leaf-100: #13160b;
+    --color-olive-leaf-200: #262b16;
+    --color-olive-leaf-300: #394121;
+    --color-olive-leaf-400: #4c562c;
+    --color-olive-leaf-500: #606c38;
+    --color-olive-leaf-600: #88994f;
+    --color-olive-leaf-700: #a9b876;
+    --color-olive-leaf-800: #c5d0a3;
+    --color-olive-leaf-900: #e2e7d1;
 
-  --color-primary: #2563eb;
-  --color-primary-hover: #1d4ed8;
+    --color-black-forest-100: #080b05;
+    --color-black-forest-200: #101509;
+    --color-black-forest-300: #18200e;
+    --color-black-forest-400: #1f2a13;
+    --color-black-forest-500: #283618;
+    --color-black-forest-600: #547133;
+    --color-black-forest-700: #80ac4d;
+    --color-black-forest-800: #aac987;
+    --color-black-forest-900: #d5e4c3;
 
-  --color-background: #f8fafc;
-  --color-surface: #ffffff;
+    --color-cornsilk-100: #5d5103;
+    --color-cornsilk-200: #baa206;
+    --color-cornsilk-300: #f8dc27;
+    --color-cornsilk-400: #fbeb84;
+    --color-cornsilk-500: #fefae0;
+    --color-cornsilk-600: #fefbe7;
+    --color-cornsilk-700: #fefced;
+    --color-cornsilk-800: #fffdf3;
+    --color-cornsilk-900: #fffef9;
 
-  --color-text: #0f172a;
-  --color-text-muted: #64748b;
-
-  --color-border: #e2e8f0;
-
-  --radius-card: 0.75rem;
-  --radius-button: 0.5rem;
-}
-
-
-/* =========================================================
-   GLOBAL RESET
-   ========================================================= */
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  min-width: 320px;
-  min-height: 100vh;
-
-  background-color: var(--color-background);
-  color: var(--color-text);
-
-  font-family: var(--font-sans);
-  line-height: 1.5;
-}
-
-
-/* =========================================================
-   ROOT
-   ========================================================= */
-
-#root {
-  min-height: 100vh;
-}
-
-
-/* =========================================================
-   TYPOGRAPHY
-   ========================================================= */
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-  margin: 0;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  line-height: 1.2;
-}
-
-p {
-  color: var(--color-text-muted);
-}
-
-
-/* =========================================================
-   LINKS
-   ========================================================= */
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-
-/* =========================================================
-   FORMS
-   Used by component/form.jsx, login.jsx and signup.jsx
-   ========================================================= */
-
-button,
-input,
-textarea,
-select {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-input,
-textarea,
-select {
-  outline: none;
-}
-
-
-/* =========================================================
-   IMAGES
-   ========================================================= */
-
-img {
-  display: block;
-  max-width: 100%;
-}
-
-
-/* =========================================================
-   SCROLLBAR
-   ========================================================= */
-
-/* Keep default scrollbar for now.
-   Custom scrollbar styling can be added later if needed. */
-
-
-/* =========================================================
-   ACCESSIBILITY
-   ========================================================= */
-
-:focus-visible {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
-}
-
-
-/* =========================================================
-   SELECTION
-   ========================================================= */
-
-::selection {
-  background-color: var(--color-primary);
-  color: white;
+    --color-sunlit-clay-100: #34210b;
+    --color-sunlit-clay-200: #684216;
+    --color-sunlit-clay-300: #9d6321;
+    --color-sunlit-clay-400: #d1842c;
+    --color-sunlit-clay-500: #dda15e;
+    --color-sunlit-clay-600: #e4b57f;
+    --color-sunlit-clay-700: #ebc79f;
+    --color-sunlit-clay-800: #f1dabf;
+    --color-sunlit-clay-900: #f8ecdf;
 }

@@ -1,0 +1,47 @@
+{
+  "destination":[
+    {
+        "id": 1,
+        "name": "Goa",
+        "location": "India",
+        "price": 5999,
+        "image": "/goa.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Manali",
+        "location": "India",
+        "price": 6999,
+        "image": "/manali.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Kashmir",
+        "location": "India",
+        "price": 8999,
+        "image": "/kashmir.jpg"
+    },
+    {
+    "id": 4,
+    "name": "Ladakh",
+    "location": "India",
+    "price": 9999,
+    "image": "/ladakh.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Jaipur",
+        "location": "India",
+        "price": 5499,
+        "image": "/jaipur.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Andaman Islands",
+        "location": "India",
+        "price": 12999,
+        "image": "/andaman.jpg"
+    }
+    
+]
+}
