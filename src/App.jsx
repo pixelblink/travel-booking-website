@@ -19,7 +19,7 @@ export default function App(){
   <Routes>
     <Route index element={<Home />} />
     <Route path="/booking" element={<Booking />} />
-    <Route path="/details" element={<Details />} />
+    <Route path="/details/:id" element={<Details />} />
     <Route path="/invoice" element={<Invoice />} />
     <Route path="/login" element={<Login />} />
     <Route path="/form" element={<Form />} />

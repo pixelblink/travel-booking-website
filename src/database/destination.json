@@ -1,47 +1,52 @@
 {
-  "destination":[
-    {
-        "id": 1,
-        "name": "Goa",
-        "location": "India",
-        "price": 5999,
-        "image": "/goa.jpg"
-    },
-    {
-        "id": 2,
-        "name": "Manali",
-        "location": "India",
-        "price": 6999,
-        "image": "/manali.jpg"
-    },
-    {
-        "id": 3,
-        "name": "Kashmir",
-        "location": "India",
-        "price": 8999,
-        "image": "/kashmir.jpg"
-    },
-    {
-    "id": 4,
-    "name": "Ladakh",
-    "location": "India",
-    "price": 9999,
-    "image": "/ladakh.jpg"
-    },
-    {
-        "id": 5,
-        "name": "Jaipur",
-        "location": "India",
-        "price": 5499,
-        "image": "/jaipur.jpg"
-    },
-    {
-        "id": 6,
-        "name": "Andaman Islands",
-        "location": "India",
-        "price": 12999,
-        "image": "/andaman.jpg"
-    }
-    
-]
+    "destination": [
+        {
+            "id": 1,
+            "name": "Goa",
+            "location": "India",
+            "price": 5999,
+            "image": "/goa.jpg",
+            "description": "Relax on beautiful beaches, explore vibrant markets, enjoy delicious local cuisine, and experience the lively charm of Goa."
+        },
+        {
+            "id": 2,
+            "name": "Manali",
+            "location": "India",
+            "price": 6999,
+            "image": "/manali.jpg",
+            "description": "Discover breathtaking mountain views, peaceful valleys, scenic trails, and the adventurous side of the Himalayas in Manali."
+        },
+        {
+            "id": 3,
+            "name": "Kashmir",
+            "location": "India",
+            "price": 8999,
+            "image": "/kashmir.jpg",
+            "description": "Experience stunning valleys, serene lakes, snow-covered mountains, and the natural beauty that makes Kashmir unforgettable."
+        },
+        {
+            "id": 4,
+            "name": "Ladakh",
+            "location": "India",
+            "price": 9999,
+            "image": "/ladakh.jpg",
+            "description": "Journey through dramatic mountains, high-altitude landscapes, peaceful monasteries, and some of India's most spectacular roads."
+        },
+        {
+            "id": 5,
+            "name": "Jaipur",
+            "location": "India",
+            "price": 5499,
+            "image": "/jaipur.jpg",
+            "description": "Explore magnificent forts, royal palaces, colorful markets, and the rich history and culture of Rajasthan's Pink City."
+        },
+        {
+            "id": 6,
+            "name": "Andaman Islands",
+            "location": "India",
+            "price": 12999,
+            "image": "/andaman.jpg",
+            "description": "Escape to crystal-clear waters, tropical beaches, coral reefs, and peaceful islands perfect for relaxation and adventure."
+        }
+    ]
 }

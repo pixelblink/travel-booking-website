@@ -16,6 +16,25 @@
     },
     {
       "id": "WMXIJH-XqFI"
+    },
+    {
+      "age": "21",
+      "name": "k",
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "contact": "46738",
+      "city": "delhi",
+      "id": "H0gmVqhbZzo"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "id": "E-gtqqrYEO4"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "id": "AqEOgQQIcmE"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

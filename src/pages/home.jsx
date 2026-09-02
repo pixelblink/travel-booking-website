@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import axios from "axios";
+import DestinationCard from "../component/destination";
+
 
 export default function Home() {
 const [destinations, setDestinations] = useState([]);
@@ -22,7 +24,7 @@ return (
             </div>
 {/* heroIMG */}
             <div>
-                <img src="/manali.jpg" className="h-100 w-[1000px] rounded-2xl object-cover shadow-lg" />
+                <img src="/kashmir.jpg" className="h-100 w-[1000px] rounded-2xl object-cover shadow-lg" />
             </div>
         </section>
 {/* travelSection */}
@@ -56,23 +58,11 @@ return (
                 <p className="mt-4 text-olive-leaf-400">Explore some of the most beautiful places for your next adventure.</p>
             </div>
 
-            <div className="grid grid-cols-3 gap-8">
-                {destinations.map((destination) => (
-                    <div key={destination.id} className="group overflow-hidden rounded-2xl bg-cornsilk-600 shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl">
-                        <div className="overflow-hidden">
-                            <img src={destination.image} alt={destination.name} className="h-60 w-full object-cover transition duration-500 group-hover:scale-105" />
-                        </div>
-                        <div className="p-6">
-                            <h3 className="text-2xl font-semibold">{destination.name}</h3>
-                            <p className="mt-1 text-olive-leaf-500">{destination.location}</p>
-                            <div className="mt-5 flex items-center justify-between">
-                                <p className="font-semibold text-black-forest-500">₹{destination.price}</p>
-                                <Link to={`/details/${destination.id}`} className="rounded-lg bg-sunlit-clay-500 px-4 py-2 font-medium text-black-forest-500 transition hover:bg-sunlit-clay-600">View Details</Link>
-                            </div>
-                        </div>
-                    </div>
-                ))}
-            </div>
+<div className="grid w-full grid-cols-3 gap-8">
+    {destinations.map((destination) => (
+        <DestinationCard key={destination.id} destination={destination} />
+    ))}
+</div>
         </section>
 
 {/* whyUsSection */}
