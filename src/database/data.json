@@ -35,6 +35,39 @@
       "email": "e98@gmail.com",
       "password": "sdf",
       "id": "AqEOgQQIcmE"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "name": "d",
+      "contact": "e",
+      "city": "d",
+      "age": "4",
+      "id": "H3tdDsYy6Qo"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "city": "c",
+      "contact": "c",
+      "age": "2",
+      "name": "a",
+      "id": "v8MCR1Pnwrg"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "name": "s",
+      "age": "2",
+      "contact": "sc",
+      "city": "sac",
+      "id": "wIbIBcwgHFs"
+    },
+    {
+      "email": "e98@gmail.com",
+      "password": "sdf",
+      "name": "w",
+      "id": "R7_CStJVufI"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

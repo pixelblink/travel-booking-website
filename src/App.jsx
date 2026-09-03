@@ -7,7 +7,9 @@ import Booking from "./pages/booking";
 import Details from "./pages/details";
 import Invoice from "./pages/invoice";
 import SignUp from "./pages/signup";
-import Form from "./database/form";
+import Form from "./database/signup";
+import Confirmation from "./pages/confirmation";
+
 
 
 
@@ -23,6 +25,7 @@ export default function App(){
     <Route path="/invoice" element={<Invoice />} />
     <Route path="/login" element={<Login />} />
     <Route path="/form" element={<Form />} />
+    <Route path="/confirmation" element={<Confirmation />} />
 
     
 
