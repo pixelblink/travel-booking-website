@@ -20,10 +20,40 @@ function submitFun(submitVar){
         return
     }
 
-    axios.post("http://localhost:3000/userdata",formData)
-    .then(()=>{
-        alert("Account created successfully")
-        navigate("/login")
+    if(formData.name.trim().length < 2){
+        alert("Please enter a valid name")
+        return
+    }
+
+    if(!formData.email.includes("@") || !formData.email.includes(".")){
+        alert("Please enter a valid email")
+        return
+    }
+
+    if(formData.password.length < 6){
+        alert("Password must be at least 6 characters")
+        return
+    }
+
+    axios.get("http://localhost:3000/userdata")
+    .then((response)=>{
+        let existingUser=response.data.find((e)=>{
+            return e.email===formData.email
+        })
+
+        if(existingUser){
+            alert("Email already registered")
+            return
+        }
+
+        axios.post("http://localhost:3000/userdata",formData)
+        .then(()=>{
+            alert("Account created successfully")
+            navigate("/login")
+        })
+        .catch(()=>{
+            alert("Something went wrong")
+        })
     })
     .catch(()=>{
         alert("Something went wrong")
@@ -32,12 +62,13 @@ function submitFun(submitVar){
 
 return(
     <>
-        <section className="flex h-[90vh] items-center justify-center gap-16 bg-cornsilk-500">
+        <section className="flex min-h-[90vh] flex-col items-center justify-center gap-10 bg-cornsilk-500 px-5 py-12 sm:px-8 lg:flex-row lg:gap-16">
 
-            <div className="bg-cornsilk-500 px-6 py-20 text-black-forest-500">
-                <h1 className="mb-8 text-center text-4xl font-bold">Create Your Account</h1>
+            <div className="w-full max-w-md bg-cornsilk-500 px-2 py-8 text-black-forest-500 sm:px-6 sm:py-20">
 
-                <form onSubmit={submitFun} className="mx-auto flex w-full max-w-md flex-col gap-3 rounded-2xl bg-cornsilk-600 p-8 shadow-lg">
+                <h1 className="mb-8 text-center text-3xl font-bold sm:text-4xl">Create Your Account</h1>
+
+                <form onSubmit={submitFun} className="mx-auto flex w-full flex-col gap-3 rounded-2xl bg-cornsilk-600 p-6 shadow-lg sm:p-8">
 
                     <label htmlFor="name">Name</label>
                     <input id="name" type="text" name="name" onChange={fun} className="rounded-lg border border-olive-leaf-300 px-4 py-2.5 outline-none focus:border-sunlit-clay-500"/>
@@ -54,7 +85,7 @@ return(
             </div>
 
             <div>
-                <img src="/loginMeme.png" alt="" className="h-125"/>
+                <img src="/loginMeme.png" alt="" className="h-auto max-h-96 w-full max-w-md object-contain lg:h-125"/>
             </div>
 
         </section>

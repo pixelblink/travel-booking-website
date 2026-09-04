@@ -68,6 +68,18 @@
       "password": "sdf",
       "name": "w",
       "id": "R7_CStJVufI"
+    },
+    {
+      "email": "ew98@gmail.com",
+      "password": "123",
+      "name": "43",
+      "id": "6t0ciUp0DUs"
+    },
+    {
+      "name": "ds",
+      "email": "ds@gmail.com",
+      "password": "ds",
+      "id": "I9aPB-qJxeU"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

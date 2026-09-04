@@ -1,11 +1,15 @@
 import { useState } from "react"
 import { Link, useNavigate } from "react-router-dom"
 import axios from "axios"
+import { useAuth } from "../backendProcesses/authContext"
+import { useBooking } from "../backendProcesses/bookingContext"
 
 function Login(){
 
 let [formData,formDataFun]=useState({})
 let navigate=useNavigate()
+let {login}=useAuth()
+let {booking}=useBooking()
 
 function fun(e){
     const {name,value}=e.target
@@ -20,6 +24,11 @@ function submitFun(submitVar){
         return
     }
 
+    if(!formData.email.includes("@") || !formData.email.includes(".")){
+        alert("Please enter a valid email")
+        return
+    }
+
     axios.get("http://localhost:3000/userdata")
     .then((response)=>{
         let user=response.data.find((e)=>{ //find tried to find if the user given email and pass exists or not 
@@ -27,8 +36,15 @@ function submitFun(submitVar){
         })
 
         if(user){
+            login(user)
             alert("Login successful")
-            navigate("/confirmation")
+
+            if(booking){
+                navigate("/confirmation")
+            }
+            else{
+                navigate("/booking")
+            }
         }
         else{
             alert("Invalid email or password")
@@ -41,9 +57,9 @@ function submitFun(submitVar){
 
 return(
     <>
-        <section className="flex h-[90vh] items-center justify-center gap-16 bg-cornsilk-500">
+        <section className="flex min-h-[90vh] flex-col items-center justify-center gap-10 bg-cornsilk-500 px-5 py-12 sm:px-8 lg:flex-row lg:gap-16">
 
-            <div>
+            <div className="w-full max-w-md">
                 <h1 className="text-3xl font-semibold text-black-forest-500">Log in to your account</h1>
                 <br />
 
@@ -60,7 +76,7 @@ return(
 
                     <br />
 
-                    <button type="submit" className="mt-[8px] w-100 rounded-[5px] bg-black-forest-500 p-[7px] text-sunlit-clay-500">Submit</button>
+                    <button type="submit" className="mt-[8px] w-full rounded-[5px] bg-black-forest-500 p-[7px] text-sunlit-clay-500">Submit</button>
 
                 </form>
 
@@ -73,7 +89,7 @@ return(
             </div>
 
             <div>
-                <img src="/loginMeme.png" alt="" className="h-125"/>
+                <img src="/loginMeme.png" alt="" className="h-auto max-h-96 w-full max-w-md object-contain lg:h-125"/>
             </div>
 
         </section>

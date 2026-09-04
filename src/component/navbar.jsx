@@ -1,22 +1,24 @@
-import { Link } from "react-router-dom";
-// import logo from "../assets/logo.svg"
+import { Link } from "react-router-dom"
+import { useAuth } from "../backendProcesses/authContext"
+import userIcon from "../assets/user.svg"
+
 export default function Navbar() {
+    let {user}=useAuth()
+
     return (
-        <nav className="sticky top-0 z-10 flex items-center justify-between border-b border-black-forest-400/30 bg-black-forest-500/80 px-10 py-4 text-cornsilk-500 backdrop-blur-md">
-<Link to="/">
-    <img src="/logo.png" alt="Wanderly" className="h-10 w-auto" />
-</Link>
-            <ul className="flex list-none gap-10 text-[18px]">
-                <li><Link to="/" className="transition hover:text-sunlit-clay-500">Home</Link></li>
-                <li><Link to="/booking" className="transition hover:text-sunlit-clay-500">Booking</Link></li>
-                <li><Link to="/details" className="transition hover:text-sunlit-clay-500">Details</Link></li>
-                <li><Link to="/invoice" className="transition hover:text-sunlit-clay-500">Invoice</Link></li>
-            </ul>
+        <nav className="fixed left-1/2 top-4 z-50 flex w-[calc(100%-2rem)] max-w-5xl -translate-x-1/2 items-center justify-between rounded-2xl bg-black-forest-500/80 px-4 py-3 text-cornsilk-500 shadow-lg backdrop-blur-md sm:top-5 sm:w-[calc(100%-3rem)] sm:px-6">
+            <Link to="/"><img src="/logo.png" alt="Wanderly" className="h-8 w-auto sm:h-9" /></Link>
 
-            <Link to="/login" className="rounded-full p-2 transition hover:bg-black-forest-400 hover:text-sunlit-clay-500">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-user-icon lucide-circle-user"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3"/><path d="M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662"/></svg>
-            </Link>       
+            <div className="flex items-center gap-3 sm:gap-5">
+                <Link to="/" className="text-sm transition hover:text-sunlit-clay-500 sm:text-base">Home</Link>
+                <Link to="/booking" className="rounded-xl bg-sunlit-clay-500 px-4 py-2 text-sm font-semibold text-black-forest-500 transition hover:bg-sunlit-clay-600 sm:px-5 sm:text-base">Booking</Link>
 
+                {user && <p className="hidden text-sm sm:block">{user.name}</p>}
+
+                <Link to="/login" className="rounded-xl p-2 transition hover:bg-black-forest-400 hover:text-sunlit-clay-500">
+                    <img src={userIcon} alt="Login" className="h-6 w-6 invert" />
+                </Link>
+            </div>
         </nav>
-    );
+    )
 }

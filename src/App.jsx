@@ -1,4 +1,4 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useMatch } from "react-router-dom";
 import Navbar from "./component/navbar";
 import Footer from "./component/footer";
 import Login from "./pages/login";
@@ -15,6 +15,8 @@ import Confirmation from "./pages/confirmation";
 
 
 export default function App(){
+  let invoicePage=useMatch("/invoice");
+
   return(
   <>
   <Navbar />
@@ -27,10 +29,10 @@ export default function App(){
     <Route path="/signup" element={<SignUp />} />
     <Route path="/confirmation" element={<Confirmation />} />
 
-    
+
 
   </Routes>
-  <Footer />
+  {!invoicePage && <Footer />}
   </>
   )
 }
